@@ -1,0 +1,48 @@
+name: Health Vietnam
+description: Health Vietnam provides a zero-auth OpenAPI 3.1 medical search API (/api/search.json,
+  /api/graph.json, /ask) and Streamable HTTP Remote MCP server (https://healthvietnam.com/mcp)
+  covering 28 clinical specialties, 961 A-Z topics across 8 live languages, and 37
+  stateless clinical calculators. Free and CC BY 4.0 with no API key required; for
+  educational and informational reference only.
+source_url: https://healthvietnam.com/en/ai-agent
+category: Search APIs For LLMs
+tags:
+- api
+- ai-powered
+- free
+- no-api-keys
+- agents
+- mcp
+- citations
+- research
+icon_url: https://healthvietnam.com/favicon.ico
+markdown: '## Pricing
+
+
+  Free (CC BY 4.0). Zero-auth public JSON endpoints and Remote Streamable HTTP MCP
+  server (`https://healthvietnam.com/mcp`); no API key, signup, or credit card required.
+
+
+  ## Endpoints & Discovery
+
+
+  - Remote MCP (Streamable HTTP): `https://healthvietnam.com/mcp`
+
+  - OpenAPI 3.1 Spec: <https://healthvietnam.com/openapi.json>
+
+  - JSON Search API: <https://healthvietnam.com/api/search.json?q=diabetes>
+
+  - Medical Knowledge Graph: <https://healthvietnam.com/api/graph.json>
+
+  - NLWeb Ask Endpoint: <https://healthvietnam.com/ask>
+
+
+  ## Links
+
+
+  - Website: <https://healthvietnam.com/en/ai-agent>
+
+  - GitHub Repository: <https://github.com/healthvietnam/healthvietnam.com>
+
+  '
+updated_at: 2026-12-15 13:05
